@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Sanggi18
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 package com.srvideo.media
 
 import android.content.ContentUris
