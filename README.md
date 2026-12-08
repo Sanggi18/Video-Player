@@ -18,13 +18,14 @@ Clean Material 3 flat UI, release APK under 2 MB, zero trackers, and designed fo
 
 ![Player](screenshots/player.webp)
 
-![Home](screenshots/home.webp)
+### App Screenshots
 
-![Settings](screenshots/settings.webp)
-
-![Vault](screenshots/vault.webp)
-
-![Sort & View](screenshots/sort.webp)
+<p align="center">
+  <img src="screenshots/home.webp" width="24%">
+  <img src="screenshots/settings.webp" width="24%">
+  <img src="screenshots/vault.webp" width="24%">
+  <img src="screenshots/sort.webp" width="24%">
+</p>
 
 ---
 
