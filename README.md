@@ -3,6 +3,7 @@
 ![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)
 ![Platform: Android](https://img.shields.io/badge/Platform-Android%207.0%2B-3DDC84.svg)
 ![APK Size](https://img.shields.io/badge/APK%20Size-%3C%202%20MB-informational.svg)
+[![Android CI](https://github.com/Sanggi18/Video-Player/actions/workflows/android.yml/badge.svg)](https://github.com/Sanggi18/Video-Player/actions/workflows/android.yml)
 
 A lightweight, fast, and ad-free local video player for Android built with **Jetpack Compose** and **Media3 ExoPlayer**.
 
@@ -49,6 +50,8 @@ git clone https://github.com/Sanggi18/Video-Player.git
 cd Video-Player
 ./gradlew assembleDebug
 ```
+
+Every push to `main` is also built automatically by [GitHub Actions](https://github.com/Sanggi18/Video-Player/actions/workflows/android.yml) — the debug APKs are available as build artifacts there.
 
 ---
 
