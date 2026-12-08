@@ -1,4 +1,7 @@
-# SRVideo — Video Player
+<p align="center">
+  <img src="logo.webp" height="128">
+  <h1 align="center">SRVideo</h1>
+</p>
 
 ![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)
 ![Platform: Android](https://img.shields.io/badge/Platform-Android%207.0%2B-3DDC84.svg)
@@ -8,6 +11,16 @@
 A lightweight, fast, and ad-free local video player for Android built with **Jetpack Compose** and **Media3 ExoPlayer**.
 
 Clean Material 3 flat UI, release APK under 2 MB, zero trackers, and designed for smooth everyday playback.
+
+---
+
+## Screenshots
+
+| Home | Settings |
+| :---: | :---: |
+| ![Home](screenshots/home.webp) | ![Settings](screenshots/settings.webp) |
+| Vault | Sort & View |
+| ![Vault](screenshots/vault.webp) | ![Sort & View](screenshots/sort.webp) |
 
 ---
 
