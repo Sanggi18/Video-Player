@@ -1,4 +1,14 @@
-# SRVideo 1.0.0 — First Release
+<p align="center">
+  <img src="logo.webp" height="128">
+</p>
+<h1 align="center">SRVideo 1.0.0</h1>
+<p align="center">First Release</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/License-GPLv3-blue.svg">
+  <img src="https://img.shields.io/badge/Platform-Android%207.0%2B-3DDC84.svg">
+  <img src="https://img.shields.io/badge/APK%20Size-%3C%202%20MB-informational.svg">
+</p>
 
 A lightweight, fast, and ad-free local video player for Android — built with Jetpack Compose and Media3 ExoPlayer. Clean Material 3 flat UI, release APK under 2 MB, zero trackers.
 

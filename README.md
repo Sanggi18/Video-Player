@@ -1,12 +1,15 @@
 <p align="center">
   <img src="logo.webp" height="128">
-  <h1 align="center">SRVideo</h1>
 </p>
+<h1 align="center">SRVideo</h1>
+<p align="center">Video Player</p>
 
-![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)
-![Platform: Android](https://img.shields.io/badge/Platform-Android%207.0%2B-3DDC84.svg)
-![APK Size](https://img.shields.io/badge/APK%20Size-%3C%202%20MB-informational.svg)
-[![Android CI](https://github.com/Sanggi18/Video-Player/actions/workflows/android.yml/badge.svg)](https://github.com/Sanggi18/Video-Player/actions/workflows/android.yml)
+<p align="center">
+  <img src="https://img.shields.io/badge/License-GPLv3-blue.svg">
+  <img src="https://img.shields.io/badge/Platform-Android%207.0%2B-3DDC84.svg">
+  <img src="https://img.shields.io/badge/APK%20Size-%3C%202%20MB-informational.svg">
+  <a href="https://github.com/Sanggi18/Video-Player/actions/workflows/android.yml"><img src="https://github.com/Sanggi18/Video-Player/actions/workflows/android.yml/badge.svg"></a>
+</p>
 
 A lightweight, fast, and ad-free local video player for Android built with **Jetpack Compose** and **Media3 ExoPlayer**.
 
@@ -55,9 +58,11 @@ Clean Material 3 flat UI, release APK under 2 MB, zero trackers, and designed fo
 
 Grab the latest release APK from the [Releases](https://github.com/Sanggi18/Video-Player/releases) page:
 
-- `SRVideo-arm64-v8a-release.apk` — Recommended for most modern Android devices
-- `SRVideo-armeabi-v7a-release.apk` — For older 32-bit ARM devices
-- `SRVideo-universal-release.apk` — Works on all architectures
+| APK | For |
+| --- | --- |
+| `SRVideo-arm64-v8a-release.apk` | Most modern Android devices (Recommended) |
+| `SRVideo-armeabi-v7a-release.apk` | Older 32-bit ARM devices |
+| `SRVideo-universal-release.apk` | Works on all architectures |
 
 ---
 
